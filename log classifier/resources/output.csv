@@ -1,0 +1,11 @@
+source,log_message,target_label
+BillingSystem,ERROR: Payment failed due to timeout,Unclassified
+AnalyticsEngine,User logged in successfully,Security Alert
+SecurityModule,Unauthorized access attempt detected,Security Alert
+ServerNode,WARNING: CPU usage is high,Unclassified
+DatabaseService,Connection to database established,Security Alert
+PaymentGateway,Transaction declined due to insufficient funds,Unclassified
+AuthService,User password reset request processed,Security Alert
+MonitoringTool,Disk space running low,Unclassified
+APIService,Request processed successfully,Unclassified
+NetworkModule,Packet loss detected in network,Unclassified
